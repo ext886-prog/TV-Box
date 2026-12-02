@@ -44,7 +44,7 @@ https://fast.hidns.vip/163189/hoy78
 #EXTINF:-1 tvg-logo="https://od.lk/s/NDlfNDAzMzQ4NTNf/tvbnews.png" tvg-name="无线新闻台" group-title="港澳台国际",无线新闻台
 http://r.jdshipin.com/CkuBd
 #EXTINF:-1 tvg-logo="https://od.lk/s/NDlfNDAzMzQ4NTFf/tvb.png" tvg-name="翡翠台" group-title="港澳台国际",翡翠台
-http://r.jdshipin.com/62WM7
+https://cdn.qd.je/163189/fct4k
 #EXTINF:-1 tvg-logo="https://od.lk/s/NDlfNDAzMzQ4NTRf/tvbplus.png" tvg-name="TVB Plus" group-title="港澳台国际",TVB Plus
 http://r.jdshipin.com/Nr5jq
 #EXTINF:-1 tvg-logo="https://od.lk/s/NDlfNDAzMzQ4NTZf/tvbxh.png" tvg-name="TVB星河" group-title="港澳台国际",TVB星河
